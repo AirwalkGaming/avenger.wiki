@@ -1,0 +1,4 @@
+### Database tables
+For example, if you'll want to create a database table for games, this enters as a main category, so you will name your table games. After that your variables will be the name of the category as singular, underline the variable (eg. game_id (int11), game_name(varchar35).
+
+If you want to create a database table for games genres, you will name the table games_genres. After that your variables will have the first letter from your main category (in our case: g), your full category name as singular (in our case: genre), underline the variable (eg. ggenre_id (tinyint2), ggenre_name(varchar35).
